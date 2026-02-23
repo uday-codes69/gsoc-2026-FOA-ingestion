@@ -1,0 +1,16 @@
+{
+    "title": "NSF Funding Opportunity (Manual/Fallback)",
+    "opportunity_number": "CISE-MSI",
+    "agency": "National Science Foundation",
+    "posted_date": "2026-02-23",
+    "close_date": "2026-04-24",
+    "estimated_funding": 5000000.0,
+    "eligibility": "Higher Education Institutions",
+    "description": "This is a fallback description for a valid NSF URL that could not be scraped.",
+    "source": "NSF",
+    "url": "https://new.nsf.gov/funding/opportunities/CISE-MSI",
+    "tags": [
+        "High Funding",
+        "NSF"
+    ]
+}
